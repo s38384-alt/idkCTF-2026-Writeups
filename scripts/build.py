@@ -27,7 +27,7 @@ Four independent axes — change any one without touching the others:
            reveal/copy; ```kali blocks get labelled prompts.
   category per-challenge "category"; board groups follow the order
            in challenges.json "categories". Unknown categories are
-           registered by scaffold.py, so new events with new
+           registered when a challenge is added, so new events with new
            category schemes need no builder changes.
 
 Index extras are derived from the data, never hand-maintained:

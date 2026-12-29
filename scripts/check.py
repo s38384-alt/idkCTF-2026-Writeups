@@ -6,7 +6,7 @@ Errors (exit 1) — things that would publish broken/wrong pages:
     but a missing theme file is an error
   * solved challenge without a (non-placeholder) flag
   * published writeup with no writeup.md, or still containing the
-    scaffold placeholders <Challenge Title> / <flag{...}>
+    template placeholders <Challenge Title> / <flag{...}>
   * local images referenced from writeup.md that do not exist
 
 Warnings — worth a look, not blocking:
@@ -51,7 +51,7 @@ def main() -> int:
         seen.add(slug)
         if c.get("category") and c["category"] not in cat_slugs:
             warnings.append(f"{slug}: category {c['category']!r} not in categories[] "
-                            "(scaffold.py --category would have added it)")
+                            "(register it in categories[])")
         pts = c.get("points")
         if pts not in (None, "") and not str(pts).isdigit():
             warnings.append(f"{slug}: points {pts!r} is not a plain integer")

@@ -19,10 +19,9 @@ change at different rates. This template keeps them separate:
 
 Consequences:
 
-- A new event is a data + theme change, not a rebuild. Copy the
-  template, edit the `event` block, pick or write a theme, done.
-- A new narrative need is a new template folder, auto-discovered by
-  `scaffold.py --list` — no builder edits.
+- A new event is a data + theme change, not a rebuild.
+- A new narrative need is a new template folder; the builder
+  discovers it automatically.
 - The builder never hardcodes category names, theme names, or style
   names. Anything hardcoded there is a future event waiting to break.
 
@@ -64,15 +63,14 @@ Consequences:
    challenges is a showcase (cards); a hundred is a board (dense
    tables). `event.index_layout` switches between the two from the
    same data — pick per event, not per site rebuild.
-8. **Dependencies are future breakage.** Builders that need font
-   downloads, image pipelines, or a JS framework fail at the worst
+8. **Dependencies are future breakage.** Builders that need remote
+   fonts, image pipelines, or a JS framework fail at the worst
    moment: the Sunday-night deploy. This builder needs Python +
    `markdown` and nothing else; syntax colour is a deliberate
    non-feature (labelled blocks + theme accent instead).
-9. **One repo per event.** Multi-event monorepos look tidy and rot
-   quietly (stale themes, half-migrated scripts). A fresh copy of
-   this template per event, with the upgraded builder carried
-   forward, is cheaper than maintaining one site forever.
+9. **One repo per event.** Keeping each event's write-ups in its
+   own repo keeps names, categories, and themes event-specific,
+   instead of forcing one structure onto every event.
 
 ## Choosing a style by challenge kind
 
@@ -88,8 +86,8 @@ Consequences:
 
 - **P1 — social card per event:** one generated `og.png` from the
   theme tokens, linked from every page. Cheap, no image pipeline.
-- **P1 — Git-connected deploy as the default path:** repo first,
-  Pages builds on push; direct `wrangler` upload stays as fallback.
+- **P1 — hosted deploy:** the generated site is published to
+  Pages, with direct upload as a fallback.
 - **P2 — CTFd/platform import:** a script that reads a *local*
   scoreboard export (JSON/CSV from the platform API) and fills
   `challenges.json` points/solves/authors, so metadata entry stops

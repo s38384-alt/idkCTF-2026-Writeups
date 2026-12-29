@@ -1,5 +1,4 @@
-# Only dependency for build.py / scaffold.py / check.py.
-# Deliberately minimal: a Pages build that needs nothing but this
-# file and system fonts will not break between events.
+# External dependency for the site builder.
+# Deliberately minimal, so the hosted build stays reproducible.
 markdown
 # Optional, not needed by the builder: pygments (experiments only).
