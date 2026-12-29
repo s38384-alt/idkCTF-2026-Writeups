@@ -1,13 +1,10 @@
 # Mystical Magic Number
 
-**Category:** Crypto
-**Author or team:** Anna · writeup by Zir (PJSEC)
+**Category:** Crypto  
+**Points:** 100  
+**Author:** Anna · writeup by Zir (PJSEC)  
 **Tools:** python3 (standard library only)
-
-## Challenge
-
-This 100-point challenge, with 305 solves and author Anna, gave me two text
-files.
+**Original challenge description:**
 
 > I made an application for certain powers to a certain
 > Mason. He told me he accepted my application but
@@ -17,6 +14,11 @@ files.
 >
 > ...huh? What's this? Another file? Maybe I could use
 > it in decoding his message
+
+## Challenge
+
+Initially, two text files for a 100-point Crypto challenge by Anna, 
+were available. I started by comparing their sizes and character sets.
 
 | File | Size | Observable contents |
 |---|---:|---|
