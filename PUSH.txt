@@ -1,0 +1,38 @@
+PUSH THIS FOLDER TO GITHUB
+==========================
+
+This folder already contains .git, the commit history, and the
+"origin" remote pointing at:
+  https://github.com/s38384-alt/idkCTF-2026-Writeups.git
+
+1. Unzip the archive.
+2. Open a terminal inside the unzipped "idkCTF-2026-Writeups" folder.
+3. Sanity-check (optional):
+       git status        # should say: on branch main, nothing to commit
+       git remote -v     # should show the origin URL above
+4. Push:
+       git push -u origin main
+   GitHub will ask you to log in (browser / credential manager).
+5. Refresh your repo page — all files should now be there.
+
+IF THE COMMIT AUTHOR SHOULD BE YOUR NORMAL GIT IDENTITY
+(the prepared commit uses a placeholder noreply address), run
+these BEFORE step 4:
+    git config user.name "YOUR NAME"
+    git config user.email "YOUR EMAIL"
+    git commit --amend --reset-author --no-edit
+
+IF THERE IS NO .git FOLDER AFTER UNZIPPING
+(e.g. you copied only the files somewhere else):
+    git init -b main
+    git add .
+    git commit -m "Initial idkCTF 2026 writeups site"
+    git remote add origin https://github.com/s38384-alt/idkCTF-2026-Writeups.git
+    git push -u origin main
+
+AFTER THE PUSH — TEST THE SITE LOCALLY
+    pip install -r requirements.txt
+    python scripts/check.py
+    python scripts/build.py
+    python -m http.server 8000 --directory _site
+Then open http://localhost:8000 in your browser.
