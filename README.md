@@ -1,6 +1,6 @@
 # idkCTF 2026 — Write-ups
 
-Write-ups by **s38384-alt** for challenges from
+Write-ups by **Zir** (team **PJSEC**) for challenges from
 [idkCTF 2026](https://ctf.idktheflag.sh/challenges) — the path that
 actually worked for each challenge, in order, with the real
 commands, the checkpoints that mattered, and the dead ends kept in.
@@ -8,10 +8,78 @@ commands, the checkpoints that mattered, and the dead ends kept in.
 Categories at this event: Crypto · Rev · Web · Pwn · Forensics ·
 OSINT · Programming · Misc.
 
-## Challenges
+![Zir — PJSEC, Users, 62nd place, 18160 points](assets/img/user-rank.png)
 
-No write-ups published yet. Challenges I solve and write up myself
-during the event will be listed here as I publish them.
+## Results
+
+**62nd place — 18160 points** (Zir, team PJSEC)
+
+![idkCTF 2026 scoreboard around 62nd place](assets/img/scoreboard-rank.png)
+
+### Solves (60, latest first)
+
+| Challenge | Category | Points |
+|---|---|---|
+| Committee_Uprising | crypto | 300 |
+| Polyleak | crypto | 200 |
+| Smooth_Paint | crypto | 200 |
+| friend of a friend | misc | 400 |
+| poisoned symbol server | rev | 300 |
+| Qǐdòng Yuánshén | misc/forensics | 300 |
+| No_More_Crashes | pwn | 200 |
+| Hash Puzzles 12 | hash puzzles | 1000 |
+| Hash Puzzles 11 | hash puzzles | 900 |
+| Hash Puzzles 10 | hash puzzles | 800 |
+| Hash Puzzles 8 | hash puzzles | 600 |
+| Hash Puzzles 9 | hash puzzles | 700 |
+| Hash Puzzles 7 | hash puzzles | 500 |
+| Hash Puzzles 6 | hash puzzles | 500 |
+| optimizationfast | rev | 500 |
+| Hash Puzzles 5 | hash puzzles | 500 |
+| optimization3 | rev | 300 |
+| optimization2 | rev | 200 |
+| Hash Puzzles 4 | hash puzzles | 400 |
+| OTP Reuses Time | crypto | 300 |
+| Hash Puzzles 3 | hash puzzles | 400 |
+| Hash Puzzles 2 | hash puzzles | 300 |
+| Personal_Bombe | crypto | 200 |
+| JPEG Quantization Seance | forensics | 300 |
+| Hash Puzzles 1 | hash puzzles | 300 |
+| Sanity Check | OSINT | 200 |
+| Stonkfish | crypto | 400 |
+| Stale Cookies | web | 100 |
+| M1cro$oft | rev | 500 |
+| Hill_Climbing | crypto | 200 |
+| ADFGX_V2 | crypto | 200 |
+| SigmaHash | rev | 500 |
+| I solved my own chall | OSINT | 400 |
+| Layered Feathers | crypto | 200 |
+| Ghost Machine | rev | 500 |
+| optimization1 | rev | 100 |
+| Come on.. not Island Man again! | misc/forensics | 300 |
+| optimization0 | rev | 100 |
+| vernamvernamvernam | crypto | 200 |
+| Square_and_Fair | crypto | 200 |
+| Multiple_Ciphers | crypto | 100 |
+| twenty-four bytes | crypto | 300 |
+| CinaaaROokit | misc/forensics | 200 |
+| Planes and tanks | OSINT | 300 |
+| Ocean Source Intelligence | OSINT | 300 |
+| Pottuh | OSINT | 100 |
+| fortnite world tour 1 | OSINT | 100 |
+| Washington | OSINT | 100 |
+| First_Cryptanalysis | crypto | 100 |
+| Pentimento | crypto | 300 |
+| Laurel_Wreath | crypto | 100 |
+| FIRE_FIRE | crypto | 100 |
+| Spartan_Attack | crypto | 100 |
+| esrever | crypto | 100 |
+| Octs are fun! | crypto | 200 |
+| 😋 | crypto | 100 |
+| The fastest runner receives the crown | misc/forensics | 300 |
+| Mystical Magic Number | crypto | 100 |
+| Easy Math | misc | 50 |
+| Rules | misc | 10 |
 
 ## What's in here
 
@@ -22,6 +90,8 @@ during the event will be listed here as I publish them.
   where one exists (input in, flag out, rerunnable)
 - [`data/challenges.json`](data/challenges.json) — the event data
   (points, solves, flags, categories) the website index is built from
+- [`assets/img/`](assets/img/) — profile and scoreboard screenshots
+  shown above
 
 ## Website
 
@@ -37,6 +107,7 @@ site.
 ## Credits
 
 Challenge names, descriptions, points, and authors belong to the
-idkCTF organizers and their respective challenge authors. All
+idkCTF organizers and their respective challenge authors. Profile
+and scoreboard screenshots are from the idkCTF website. All
 write-up prose, solver scripts, site code, and figures in this repo
 are my own work from the event.
