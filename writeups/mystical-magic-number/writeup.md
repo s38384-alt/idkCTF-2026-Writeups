@@ -23,7 +23,7 @@ files.
 | `secret.txt` | 311 B | 311 printable ASCII characters; 66 distinct symbols |
 | `glevwix.txt` | 67 B | 67 printable ASCII characters; 67 distinct symbols |
 
-![Cropped challenge page showing the title, points, solve count, author, prompt, and download buttons](assets/01-challenge.png)
+![Cropped challenge page showing the title, points, solve count, author, prompt, and download buttons](assets/mystical_magic_number_screenshot.png)
 
 ## What I tried
 

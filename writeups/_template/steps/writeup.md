@@ -15,7 +15,7 @@ The handout `<files>` contains:
 |---|---|---|
 | `<file>` | <bytes> | <type / contents> |
 
-![the challenge dialog](assets/01-challenge.png)
+![the challenge dialog](assets/<challenge>_screenshot.png)
 
 <First observations: file type, strings, metadata, anything odd.>
 

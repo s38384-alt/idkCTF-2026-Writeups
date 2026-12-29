@@ -38,7 +38,7 @@ $ <command>
 
 ## Screenshots / figures to take
 
-- [ ] challenge dialog (`assets/01-challenge.png`)
+- [ ] challenge dialog (`assets/<challenge>_screenshot.png`)
 - [ ] terminal output at the key step
 - [ ] flag submission / scoreboard
 
