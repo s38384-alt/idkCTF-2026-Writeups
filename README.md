@@ -12,11 +12,8 @@ OSINT · Programming · Misc.
 
 ## Challenges
 
-| # | Challenge | Category | Points | Author | Flag | Write-up |
-|---|---|---|---|---|---|---|
-| 1 | entropy | Forensics | 500 | Zemi | `idk{...}` | in progress — working notes in [`writeups/entropy/notes.md`](writeups/entropy/notes.md) |
-
-_Status: 1 solved so far, first write-up in preparation._
+No write-ups published yet. Challenges I solve and write up myself
+during the event will be listed here as I publish them.
 
 ## What's in here
 

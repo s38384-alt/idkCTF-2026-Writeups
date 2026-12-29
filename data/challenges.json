@@ -44,26 +44,5 @@
       "name": "Misc"
     }
   ],
-  "challenges": [
-    {
-      "slug": "entropy",
-      "title": "entropy",
-      "category": "forensics",
-      "points": 500,
-      "author": "Zemi",
-      "solves": null,
-      "difficulty": "hard",
-      "tags": [
-        "forensics",
-        "rans",
-        "reed-solomon",
-        "walsh-hadamard"
-      ],
-      "style": "dossier",
-      "solved": false,
-      "solved_at": null,
-      "writeup": false,
-      "flag": ""
-    }
-  ]
+  "challenges": []
 }
