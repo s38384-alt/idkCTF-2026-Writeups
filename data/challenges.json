@@ -1,0 +1,69 @@
+{
+  "event": {
+    "name": "idkCTF 2026",
+    "handle": "",
+    "tagline": "Write-ups, solver scripts, and working notes for every challenge solved \u2014 with the dead ends kept in.",
+    "flag_format": "idk{...}",
+    "url": "",
+    "start": "",
+    "end": "",
+    "theme": "signal-red",
+    "index_layout": "board"
+  },
+  "categories": [
+    {
+      "slug": "crypto",
+      "name": "Crypto"
+    },
+    {
+      "slug": "rev",
+      "name": "Rev"
+    },
+    {
+      "slug": "web",
+      "name": "Web"
+    },
+    {
+      "slug": "pwn",
+      "name": "Pwn"
+    },
+    {
+      "slug": "forensics",
+      "name": "Forensics"
+    },
+    {
+      "slug": "osint",
+      "name": "OSINT"
+    },
+    {
+      "slug": "programming",
+      "name": "Programming"
+    },
+    {
+      "slug": "misc",
+      "name": "Misc"
+    }
+  ],
+  "challenges": [
+    {
+      "slug": "entropy",
+      "title": "entropy",
+      "category": "forensics",
+      "points": 500,
+      "author": "Zemi",
+      "solves": null,
+      "difficulty": "hard",
+      "tags": [
+        "forensics",
+        "rans",
+        "reed-solomon",
+        "walsh-hadamard"
+      ],
+      "style": "dossier",
+      "solved": false,
+      "solved_at": null,
+      "writeup": false,
+      "flag": ""
+    }
+  ]
+}

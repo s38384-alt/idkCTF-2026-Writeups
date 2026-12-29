@@ -1,0 +1,39 @@
+/* Paper-light theme — proof the token system is not dark-only.
+   Light page, ink text, one indigo accent, serif display.
+   Useful for academic / minimal events where a dark theme would
+   feel wrong. Original token values; no artwork copied. */
+
+:root {
+  --bg: #f7f5ef;
+  --panel: #ffffff;
+  --panel-2: #efece3;
+  --line: #ddd6c4;
+  --line-strong: #b9b09a;
+  --text: #1c1e26;
+  --muted: #5d6470;
+  --link: #3d348b;
+  --signal: #5b4bc4;
+  --signal-deep: #342a7d;
+  --signal-soft: rgba(91, 75, 196, 0.10);
+  --ok: #137547;
+  --code-bg: #232030;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --display: Georgia, "Times New Roman", serif;
+  --wrap: 880px;
+  --radius: 6px;
+}
+
+body {
+  background:
+    linear-gradient(180deg, #efe9da 0%, var(--bg) 280px);
+}
+
+.site-head {
+  background: linear-gradient(120deg, var(--signal-deep), var(--signal));
+}
+article.panel h1, .site-head h1 { font-family: var(--display); }
+
+/* Code stays dark-on-light-page for terminal readability in every theme. */
+pre { color: #eee; }
+pre code { color: inherit; }

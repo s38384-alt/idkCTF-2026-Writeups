@@ -1,0 +1,5 @@
+# Only dependency for build.py / scaffold.py / check.py.
+# Deliberately minimal: a Pages build that needs nothing but this
+# file and system fonts will not break between events.
+markdown
+# Optional, not needed by the builder: pygments (experiments only).
