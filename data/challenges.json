@@ -42,6 +42,10 @@
     {
       "slug": "misc",
       "name": "Misc"
+    },
+    {
+      "slug": "misc-forensics",
+      "name": "misc/forensics"
     }
   ],
   "challenges": [
@@ -59,6 +63,27 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{cuSt0m_ch4r53t_n_b4s3_ftw!}"
+    },
+    {
+      "slug": "fastest-runner-receives-the-crown",
+      "title": "The fastest runner receives the crown",
+      "category": "misc-forensics",
+      "points": 300,
+      "author": "nulled",
+      "solves": 114,
+      "difficulty": "easy",
+      "tags": [
+        "run-3",
+        "achievement-ids",
+        "initialism",
+        "obfuscated-js",
+        "flag-format"
+      ],
+      "style": "educational-walkthrough",
+      "solved": true,
+      "solved_at": "2026-12-26",
+      "writeup": "writeups/fastest-runner-receives-the-crown/writeup.md",
+      "flag": "idk{REVERSING_BSFUCATED_JS}"
     }
   ]
 }

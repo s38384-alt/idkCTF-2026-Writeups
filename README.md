@@ -80,7 +80,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | esrever | crypto | 100 |
 | Octs are fun! | crypto | 200 |
 | 😋 | crypto | 100 |
-| The fastest runner receives the crown | misc/forensics | 300 |
+| [The fastest runner receives the crown](writeups/fastest-runner-receives-the-crown/writeup.md) | misc/forensics | 300 |
 | [Mystical Magic Number](writeups/mystical-magic-number/writeup.md) | crypto | 100 |
 | Easy Math | misc | 50 |
 | Rules | misc | 10 |
