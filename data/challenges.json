@@ -84,6 +84,21 @@
       "solved_at": "2026-12-26",
       "writeup": "writeups/fastest-runner-receives-the-crown/writeup.md",
       "flag": "idk{REVERSING_BSFUCATED_JS}"
+    },
+    {
+      "slug": "face-savoring-food",
+      "title": "\ud83d\ude0b",
+      "category": "crypto",
+      "points": 100,
+      "author": "nila",
+      "solves": 295,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{brown}"
     }
   ]
 }
