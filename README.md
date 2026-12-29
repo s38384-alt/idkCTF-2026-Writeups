@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/img/idkthectf-logo.svg" alt="idkCTF logo" width="420"></p>
+
 # idkCTF 2026 — Write-ups
 
 Write-ups by **Zir** (team **PJSEC**) for challenges from
@@ -12,7 +14,9 @@ OSINT · Programming · Misc.
 
 ## Results
 
-**62nd place — 18160 points** (Zir, team PJSEC)
+**Team PJSEC: 62nd place — 18160 points (team total).**
+**My solves: 17760 points** — the remaining 400 team points
+came from a teammate, so the screenshot total is the team's, not mine alone.
 
 ![idkCTF 2026 scoreboard around 62nd place](assets/img/scoreboard-rank.png)
 
@@ -77,7 +81,7 @@ OSINT · Programming · Misc.
 | Octs are fun! | crypto | 200 |
 | 😋 | crypto | 100 |
 | The fastest runner receives the crown | misc/forensics | 300 |
-| Mystical Magic Number | crypto | 100 |
+| [Mystical Magic Number](writeups/mystical-magic-number/writeup.md) | crypto | 100 |
 | Easy Math | misc | 50 |
 | Rules | misc | 10 |
 
@@ -108,6 +112,7 @@ site.
 
 Challenge names, descriptions, points, and authors belong to the
 idkCTF organizers and their respective challenge authors. Profile
-and scoreboard screenshots are from the idkCTF website. All
+and scoreboard screenshots and the event logo are from the
+idkCTF website. All
 write-up prose, solver scripts, site code, and figures in this repo
 are my own work from the event.

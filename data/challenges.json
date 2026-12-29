@@ -1,7 +1,7 @@
 {
   "event": {
     "name": "idkCTF 2026",
-    "handle": "",
+    "handle": "Zir",
     "tagline": "Write-ups, solver scripts, and working notes for every challenge solved \u2014 with the dead ends kept in.",
     "flag_format": "idk{...}",
     "url": "",
@@ -44,5 +44,21 @@
       "name": "Misc"
     }
   ],
-  "challenges": []
+  "challenges": [
+    {
+      "slug": "mystical-magic-number",
+      "title": "Mystical Magic Number",
+      "category": "crypto",
+      "points": 100,
+      "author": "Anna",
+      "solves": 305,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{cuSt0m_ch4r53t_n_b4s3_ftw!}"
+    }
+  ]
 }
