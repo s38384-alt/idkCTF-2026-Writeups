@@ -255,6 +255,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{lily_park}"
+    },
+    {
+      "slug": "ocean-source-intelligence",
+      "title": "Ocean Source Intelligence",
+      "category": "osint",
+      "points": 300,
+      "author": "blzzxrd",
+      "solves": 161,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{Deans_Blue_Hole}"
     }
   ]
 }
