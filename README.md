@@ -29,7 +29,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Smooth_Paint | crypto | 200 |
 | friend of a friend | misc | 400 |
 | poisoned symbol server | rev | 300 |
-| Qǐdòng Yuánshén | misc/forensics | 300 |
+| [Qǐdòng Yuánshén](writeups/qidong-yuanshen/writeup.md) | misc/forensics | 300 |
 | [No_More_Crashes](writeups/no-more-crashes/writeup.md) | pwn | 200 |
 | [Hash Puzzles 12](writeups/hash-puzzles-12/writeup.md) | hash puzzles | 1000 |
 | [Hash Puzzles 11](writeups/hash-puzzles-11/writeup.md) | hash puzzles | 900 |
