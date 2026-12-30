@@ -855,6 +855,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{c4e29708f2a96c30901efbe08dfdf5db}"
+    },
+    {
+      "slug": "poisoned-symbol-server",
+      "title": "poisoned symbol server",
+      "category": "rev",
+      "points": 300,
+      "author": "zemi",
+      "solves": 84,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{symb0ls_c4n_b3_s0c14l_3ng1n33r1ng}"
     }
   ]
 }

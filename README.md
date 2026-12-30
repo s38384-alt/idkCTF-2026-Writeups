@@ -28,7 +28,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Polyleak | crypto | 200 |
 | Smooth_Paint | crypto | 200 |
 | friend of a friend | misc | 400 |
-| poisoned symbol server | rev | 300 |
+| [poisoned symbol server](writeups/poisoned-symbol-server/writeup.md) | rev | 300 |
 | [Qǐdòng Yuánshén](writeups/qidong-yuanshen/writeup.md) | misc/forensics | 300 |
 | [No_More_Crashes](writeups/no-more-crashes/writeup.md) | pwn | 200 |
 | [Hash Puzzles 12](writeups/hash-puzzles-12/writeup.md) | hash puzzles | 1000 |
