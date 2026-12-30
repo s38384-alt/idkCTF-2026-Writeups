@@ -75,7 +75,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | First_Cryptanalysis | crypto | 100 |
 | Pentimento | crypto | 300 |
 | Laurel_Wreath | crypto | 100 |
-| FIRE_FIRE | crypto | 100 |
+| [FIRE_FIRE](writeups/fire-fire/writeup.md) | crypto | 100 |
 | [Spartan_Attack](writeups/spartan-attack/writeup.md) | crypto | 100 |
 | [esrever](writeups/esrever/writeup.md) | crypto | 100 |
 | [Octs are fun!](writeups/octs-are-fun/writeup.md) | crypto | 200 |

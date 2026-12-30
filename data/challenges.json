@@ -150,6 +150,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{S3nd_Th15_f14g_t0_Ly5and3r_3e89636e333529e53e27d71629b6a25a}"
+    },
+    {
+      "slug": "fire-fire",
+      "title": "FIRE_FIRE",
+      "category": "crypto",
+      "points": 100,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 203,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{26_l3t7er5_4nd_10_numb3r5_m4k3_6_t1me5_6_e9773ab1edd0fc515b}"
     }
   ]
 }
