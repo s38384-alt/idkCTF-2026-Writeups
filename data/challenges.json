@@ -510,6 +510,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{791e4da650212d4b62bcf3e3775643945cfafb0338933f8edae8ba9e83c0034f}"
+    },
+    {
+      "slug": "stale-cookies",
+      "title": "Stale Cookies",
+      "category": "web",
+      "points": 100,
+      "author": "Halo",
+      "solves": 235,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{c00k1e_m0nst3r_4t3_th3_st4l3_c4ch3}"
     }
   ]
 }
