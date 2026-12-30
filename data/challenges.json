@@ -420,6 +420,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{e5c10859fcdd5a058a5bc9280b6461ac}"
+    },
+    {
+      "slug": "layered-feathers",
+      "title": "Layered Feathers",
+      "category": "crypto",
+      "points": 200,
+      "author": "Burd",
+      "solves": 178,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{b1rd0f@_f3ather_f1ock_together}"
     }
   ]
 }
