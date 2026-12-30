@@ -330,6 +330,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{mU1t1P13_C1ph3r5_d0nT_b3aT_0nE_6feda6998b1a21a0d787208eafbb}"
+    },
+    {
+      "slug": "square-and-fair",
+      "title": "Square_and_Fair",
+      "category": "crypto",
+      "points": 200,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 104,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{p14yf41r_mu5tv3_rea1ly_l0v3d_squ4r35_0c5620c8c785ad46a5b7f5}"
     }
   ]
 }
