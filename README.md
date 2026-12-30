@@ -46,7 +46,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | OTP Reuses Time | crypto | 300 |
 | Hash Puzzles 3 | hash puzzles | 400 |
 | Hash Puzzles 2 | hash puzzles | 300 |
-| Personal_Bombe | crypto | 200 |
+| [Personal_Bombe](writeups/personal-bombe/writeup.md) | crypto | 200 |
 | [JPEG Quantization Seance](writeups/jpeg-quantization-seance/writeup.md) | forensics | 300 |
 | [Hash Puzzles 1](writeups/hash-puzzles-1/writeup.md) | hash puzzles | 300 |
 | [Sanity Check](writeups/sanity-check/writeup.md) | OSINT | 200 |

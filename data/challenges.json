@@ -585,6 +585,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{qu4nt_t4bl3s_wh1sp3r_b3tw33n_sc4ns}"
+    },
+    {
+      "slug": "personal-bombe",
+      "title": "Personal_Bombe",
+      "category": "crypto",
+      "points": 200,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 43,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{m0dern_c0mput3r5_4r3_b3t73r_7h4n_b0mbe5_f46eb5bd4bf1dc1d3ce}"
     }
   ]
 }
