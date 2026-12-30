@@ -300,6 +300,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{f0r3ns1cs_r3v_c1naaa_r00k1t??????????????????????????????????..................................................lol_easy????????????????????????}"
+    },
+    {
+      "slug": "twenty-four-bytes",
+      "title": "twenty-four bytes",
+      "category": "crypto",
+      "points": 300,
+      "author": "Halo",
+      "solves": 137,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{tw3nty_f0ur_byt3s_w4snt_3n0ugh}"
     }
   ]
 }
