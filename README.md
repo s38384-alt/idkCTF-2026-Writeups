@@ -66,7 +66,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Square_and_Fair | crypto | 200 |
 | Multiple_Ciphers | crypto | 100 |
 | twenty-four bytes | crypto | 300 |
-| CinaaaROokit | misc/forensics | 200 |
+| [CinaaaR0okit](writeups/cinaaar0okit/writeup.md) | misc/forensics | 200 |
 | [Planes and tanks](writeups/planes-and-tanks/writeup.md) | OSINT | 300 |
 | [Ocean Source Intelligence](writeups/ocean-source-intelligence/writeup.md) | OSINT | 300 |
 | [Pottuh](writeups/pottuh/writeup.md) | OSINT | 100 |

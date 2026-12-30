@@ -285,6 +285,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{32.93,-85.98-lake_martin_invitational_marching_contest}"
+    },
+    {
+      "slug": "cinaaar0okit",
+      "title": "CinaaaR0okit",
+      "category": "misc-forensics",
+      "points": 200,
+      "author": "Yuu-chan",
+      "solves": 95,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{f0r3ns1cs_r3v_c1naaa_r00k1t??????????????????????????????????..................................................lol_easy????????????????????????}"
     }
   ]
 }

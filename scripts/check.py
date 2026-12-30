@@ -58,7 +58,7 @@ def main() -> int:
 
         if c.get("solved"):
             flag = str(c.get("flag") or "")
-            if not flag or "<" in flag or "..." in flag:
+            if not flag or "<" in flag or "{...}" in flag or flag == "...":  # "..." alone in a real flag body is fine (e.g. dot runs)
                 errors.append(f"{slug}: marked solved but flag is missing/placeholder")
 
         if c.get("writeup"):
