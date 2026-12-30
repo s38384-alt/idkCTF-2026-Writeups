@@ -73,7 +73,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | fortnite world tour 1 | OSINT | 100 |
 | Washington | OSINT | 100 |
 | First_Cryptanalysis | crypto | 100 |
-| Pentimento | crypto | 300 |
+| [Pentimento](writeups/pentimento/writeup.md) | crypto | 300 |
 | [Laurel_Wreath](writeups/laurel-wreath/writeup.md) | crypto | 100 |
 | [FIRE_FIRE](writeups/fire-fire/writeup.md) | crypto | 100 |
 | [Spartan_Attack](writeups/spartan-attack/writeup.md) | crypto | 100 |

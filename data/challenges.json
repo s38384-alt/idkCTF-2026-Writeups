@@ -180,6 +180,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{1_S4w_Jul1u5_C4e5ar_w1Th_7hE_l4ur31_wr3a7h!_2a1f96ebda3d4c6}"
+    },
+    {
+      "slug": "pentimento",
+      "title": "Pentimento",
+      "category": "crypto",
+      "points": 300,
+      "author": "jason",
+      "solves": 119,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{3r4sur3s_s33_und3r_th3_p41nt_01331f23}"
     }
   ]
 }
