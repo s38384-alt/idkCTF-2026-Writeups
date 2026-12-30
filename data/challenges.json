@@ -600,6 +600,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{m0dern_c0mput3r5_4r3_b3t73r_7h4n_b0mbe5_f46eb5bd4bf1dc1d3ce}"
+    },
+    {
+      "slug": "hash-puzzles-2",
+      "title": "Hash Puzzles 2",
+      "category": "crypto",
+      "points": 300,
+      "author": "Zemi",
+      "solves": 144,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "left_199687|right_60438"
     }
   ]
 }
