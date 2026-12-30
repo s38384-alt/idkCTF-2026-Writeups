@@ -49,7 +49,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Personal_Bombe | crypto | 200 |
 | JPEG Quantization Seance | forensics | 300 |
 | Hash Puzzles 1 | hash puzzles | 300 |
-| Sanity Check | OSINT | 200 |
+| [Sanity Check](writeups/sanity-check/writeup.md) | OSINT | 200 |
 | [Stonkfish](writeups/stonkfish/writeup.md) | crypto | 400 |
 | [Stale Cookies](writeups/stale-cookies/writeup.md) | web | 100 |
 | [M1cro$oft](writeups/m1crosoft/writeup.md) | rev | 500 |

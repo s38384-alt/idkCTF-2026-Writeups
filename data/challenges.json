@@ -540,6 +540,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{1_h0p3_y0u_3nj0y3d_my_f1n4l_f1shy_ch4l1}"
+    },
+    {
+      "slug": "sanity-check",
+      "title": "Sanity Check",
+      "category": "osint",
+      "points": 200,
+      "author": "Qu1ck5h0t",
+      "solves": 166,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{CCA818}"
     }
   ]
 }
