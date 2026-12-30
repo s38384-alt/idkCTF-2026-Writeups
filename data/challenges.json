@@ -465,6 +465,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{d4mn_5cr4tch_R3_1s_he11_o7!}"
+    },
+    {
+      "slug": "adfgx-v2",
+      "title": "ADFGX_V2",
+      "category": "crypto",
+      "points": 200,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 54,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{d1d_y0u_501v3_7h1s_f45t3r_7h4n_th3_fr3nch?_20f57c21df8fc6df}"
     }
   ]
 }
