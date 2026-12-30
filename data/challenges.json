@@ -615,6 +615,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "left_199687|right_60438"
+    },
+    {
+      "slug": "hash-puzzles-3",
+      "title": "Hash Puzzles 3",
+      "category": "crypto",
+      "points": 400,
+      "author": "Zemi",
+      "solves": 137,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "red_147061|blue_280671|green_108489"
     }
   ]
 }
