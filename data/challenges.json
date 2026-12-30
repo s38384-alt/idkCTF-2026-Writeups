@@ -135,6 +135,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{A_t0_Z_4nd_z_T0_a_bf0def3f75bfae9bab3f738483b200dfc71b30742}"
+    },
+    {
+      "slug": "spartan-attack",
+      "title": "Spartan_Attack",
+      "category": "crypto",
+      "points": 100,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 254,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{S3nd_Th15_f14g_t0_Ly5and3r_3e89636e333529e53e27d71629b6a25a}"
     }
   ]
 }
