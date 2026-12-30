@@ -31,24 +31,24 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | [poisoned symbol server](writeups/poisoned-symbol-server/writeup.md) | rev | 300 |
 | [Qǐdòng Yuánshén](writeups/qidong-yuanshen/writeup.md) | misc/forensics | 300 |
 | [No_More_Crashes](writeups/no-more-crashes/writeup.md) | pwn | 200 |
-| [Hash Puzzles 12](writeups/hash-puzzles-12/writeup.md) | hash puzzles | 1000 |
-| [Hash Puzzles 11](writeups/hash-puzzles-11/writeup.md) | hash puzzles | 900 |
-| [Hash Puzzles 10](writeups/hash-puzzles-10/writeup.md) | hash puzzles | 800 |
-| [Hash Puzzles 8](writeups/hash-puzzles-8/writeup.md) | hash puzzles | 600 |
-| [Hash Puzzles 9](writeups/hash-puzzles-9/writeup.md) | hash puzzles | 700 |
-| [Hash Puzzles 7](writeups/hash-puzzles-7/writeup.md) | hash puzzles | 500 |
-| [Hash Puzzles 6](writeups/hash-puzzles-6/writeup.md) | hash puzzles | 500 |
+| [Hash Puzzles 12](writeups/hash-puzzles-12/writeup.md) | crypto | 1000 |
+| [Hash Puzzles 11](writeups/hash-puzzles-11/writeup.md) | crypto | 900 |
+| [Hash Puzzles 10](writeups/hash-puzzles-10/writeup.md) | crypto | 800 |
+| [Hash Puzzles 8](writeups/hash-puzzles-8/writeup.md) | crypto | 600 |
+| [Hash Puzzles 9](writeups/hash-puzzles-9/writeup.md) | crypto | 700 |
+| [Hash Puzzles 7](writeups/hash-puzzles-7/writeup.md) | crypto | 500 |
+| [Hash Puzzles 6](writeups/hash-puzzles-6/writeup.md) | crypto | 500 |
 | [optimizationfast](writeups/optimizationfast/writeup.md) | rev | 500 |
-| [Hash Puzzles 5](writeups/hash-puzzles-5/writeup.md) | hash puzzles | 500 |
+| [Hash Puzzles 5](writeups/hash-puzzles-5/writeup.md) | crypto | 500 |
 | [optimization3](writeups/optimization3/writeup.md) | rev | 300 |
 | [optimization2](writeups/optimization2/writeup.md) | rev | 200 |
-| [Hash Puzzles 4](writeups/hash-puzzles-4/writeup.md) | hash puzzles | 400 |
+| [Hash Puzzles 4](writeups/hash-puzzles-4/writeup.md) | crypto | 400 |
 | [OTP Reuses Time](writeups/otp-reuses-time/writeup.md) | crypto | 300 |
-| [Hash Puzzles 3](writeups/hash-puzzles-3/writeup.md) | hash puzzles | 400 |
-| [Hash Puzzles 2](writeups/hash-puzzles-2/writeup.md) | hash puzzles | 300 |
+| [Hash Puzzles 3](writeups/hash-puzzles-3/writeup.md) | crypto | 400 |
+| [Hash Puzzles 2](writeups/hash-puzzles-2/writeup.md) | crypto | 300 |
 | [Personal_Bombe](writeups/personal-bombe/writeup.md) | crypto | 200 |
 | [JPEG Quantization Seance](writeups/jpeg-quantization-seance/writeup.md) | forensics | 300 |
-| [Hash Puzzles 1](writeups/hash-puzzles-1/writeup.md) | hash puzzles | 300 |
+| [Hash Puzzles 1](writeups/hash-puzzles-1/writeup.md) | crypto | 300 |
 | [Sanity Check](writeups/sanity-check/writeup.md) | OSINT | 200 |
 | [Stonkfish](writeups/stonkfish/writeup.md) | crypto | 400 |
 | [Stale Cookies](writeups/stale-cookies/writeup.md) | web | 100 |

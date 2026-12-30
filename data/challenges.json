@@ -71,18 +71,12 @@
       "points": 300,
       "author": "nulled",
       "solves": 114,
-      "difficulty": "easy",
-      "tags": [
-        "run-3",
-        "achievement-ids",
-        "initialism",
-        "obfuscated-js",
-        "flag-format"
-      ],
-      "style": "educational-walkthrough",
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
       "solved": true,
-      "solved_at": "2026-12-26",
-      "writeup": "writeups/fastest-runner-receives-the-crown/writeup.md",
+      "solved_at": null,
+      "writeup": true,
       "flag": "idk{REVERSING_BSFUCATED_JS}"
     },
     {
@@ -108,13 +102,7 @@
       "author": "Halo_1",
       "solves": 209,
       "difficulty": "",
-      "tags": [
-        "octonions",
-        "diffie-hellman",
-        "pohlig-hellman",
-        "smooth-order",
-        "cayley-dickson"
-      ],
+      "tags": [],
       "style": "dossier",
       "solved": true,
       "solved_at": null,
