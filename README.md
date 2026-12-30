@@ -61,7 +61,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Ghost Machine | rev | 500 |
 | optimization1 | rev | 100 |
 | Come on.. not Island Man again! | misc/forensics | 300 |
-| optimization0 | rev | 100 |
+| [optimization0](writeups/optimization0/writeup.md) | rev | 100 |
 | [vernamvernamvernam](writeups/vernamvernamvernam/writeup.md) | crypto | 200 |
 | [Square_and_Fair](writeups/square-and-fair/writeup.md) | crypto | 200 |
 | [Multiple_Ciphers](writeups/multiple-ciphers/writeup.md) | crypto | 100 |
