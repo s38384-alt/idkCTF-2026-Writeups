@@ -77,7 +77,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Laurel_Wreath | crypto | 100 |
 | FIRE_FIRE | crypto | 100 |
 | Spartan_Attack | crypto | 100 |
-| esrever | crypto | 100 |
+| [esrever](writeups/esrever/writeup.md) | crypto | 100 |
 | [Octs are fun!](writeups/octs-are-fun/writeup.md) | crypto | 200 |
 | [😋](writeups/face-savoring-food/writeup.md) | crypto | 100 |
 | [The fastest runner receives the crown](writeups/fastest-runner-receives-the-crown/writeup.md) | misc/forensics | 300 |
