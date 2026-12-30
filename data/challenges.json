@@ -630,6 +630,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "red_147061|blue_280671|green_108489"
+    },
+    {
+      "slug": "otp-reuses-time",
+      "title": "OTP Reuses Time",
+      "category": "crypto",
+      "points": 300,
+      "author": "Zemi",
+      "solves": 61,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{tim3_b4s3d_crypto_w4s_n3v3r_r4nd0m}"
     }
   ]
 }

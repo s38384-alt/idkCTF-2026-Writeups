@@ -43,7 +43,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | optimization3 | rev | 300 |
 | optimization2 | rev | 200 |
 | Hash Puzzles 4 | hash puzzles | 400 |
-| OTP Reuses Time | crypto | 300 |
+| [OTP Reuses Time](writeups/otp-reuses-time/writeup.md) | crypto | 300 |
 | [Hash Puzzles 3](writeups/hash-puzzles-3/writeup.md) | hash puzzles | 400 |
 | [Hash Puzzles 2](writeups/hash-puzzles-2/writeup.md) | hash puzzles | 300 |
 | [Personal_Bombe](writeups/personal-bombe/writeup.md) | crypto | 200 |
