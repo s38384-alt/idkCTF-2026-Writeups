@@ -2,8 +2,37 @@
 **Category:** Crypto
 **Points:** 300
 **Author:** Zemi · writeup by Zir (PJSEC)
-**Tools:** gcc with OpenMP and OpenSSL (search), Python 3 with hashlib
-**Original challenge description:** "I've got a hash. You've got a computer. Find the string that produces the exact SHA-256 digest below."
+**Tools:** gcc with OpenMP and OpenSSL (search), Python 3 with hashlib (verification and folder solver)
+**Original challenge description:**
+
+```text
+
+I've got a hash. You've got a computer.
+
+Find the string that produces the exact SHA-256 digest below.
+
+Target SHA-256:
+5e90e15538b1c1985c83f6122e0452e9d4227474c2c7114a96c60c3131ad4e9c
+
+Rules
+
+Your submitted string must follow this format:
+
+idktheCTF-2026:<nonce>
+
+Where:
+- <nonce> is a decimal integer between 0 and 20000000, inclusive.
+- No leading zeroes are allowed, except for 0 itself.
+- The hash is calculated over the complete ASCII string.
+- The SHA-256 digest must match the target exactly.
+
+Example candidate:
+idktheCTF-2026:12345
+
+That example is not the solution.
+
+Submit the complete string, not the hash or the program used to discover it.
+```
 
 ## Challenge
 Find an ASCII string of the form `idktheCTF-2026:<nonce>` whose SHA-256 digest equals a 256-bit target. The nonce is a decimal integer from 0 to 20,000,000 with no leading zeroes (except `0`).
