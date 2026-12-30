@@ -31,7 +31,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | poisoned symbol server | rev | 300 |
 | Qǐdòng Yuánshén | misc/forensics | 300 |
 | No_More_Crashes | pwn | 200 |
-| Hash Puzzles 12 | hash puzzles | 1000 |
+| [Hash Puzzles 12](writeups/hash-puzzles-12/writeup.md) | hash puzzles | 1000 |
 | [Hash Puzzles 11](writeups/hash-puzzles-11/writeup.md) | hash puzzles | 900 |
 | [Hash Puzzles 10](writeups/hash-puzzles-10/writeup.md) | hash puzzles | 800 |
 | [Hash Puzzles 8](writeups/hash-puzzles-8/writeup.md) | hash puzzles | 600 |

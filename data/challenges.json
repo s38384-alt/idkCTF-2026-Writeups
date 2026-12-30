@@ -810,6 +810,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "010be,7b80a,0bc05,19696,bfbb5,ef273,0fb7d,6d26f,63d26,71bd7,10f86,9db66,68441,80976,021aa,1e58b"
+    },
+    {
+      "slug": "hash-puzzles-12",
+      "title": "Hash Puzzles 12",
+      "category": "crypto",
+      "points": 1000,
+      "author": "Zemi",
+      "solves": 103,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "0dc246,1acc76,0e5c03,02db2c,123153,168692,1d20e4,03444a,1da562,0231b3,1bb343,1c230e,0cabeb,0f3307,1c9d56,1175a9,05ea2c,0b77ce,02bb78,16dea4,15637c,1a4d3b,0647c2,0af520,05eb87,022ff1,05ec85,0f7eeb,1f6c60,1729a2,1bc5e2,0eec86"
     }
   ]
 }
