@@ -825,6 +825,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "0dc246,1acc76,0e5c03,02db2c,123153,168692,1d20e4,03444a,1da562,0231b3,1bb343,1c230e,0cabeb,0f3307,1c9d56,1175a9,05ea2c,0b77ce,02bb78,16dea4,15637c,1a4d3b,0647c2,0af520,05eb87,022ff1,05ec85,0f7eeb,1f6c60,1729a2,1bc5e2,0eec86"
+    },
+    {
+      "slug": "no-more-crashes",
+      "title": "No_More_Crashes",
+      "category": "pwn",
+      "points": 200,
+      "author": "Highest-Climber",
+      "solves": 126,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{1k_H0w_4_Cr45H_6Av3_y0U_tH3_f146_9b3ea409970ff62d11813c552}"
     }
   ]
 }
