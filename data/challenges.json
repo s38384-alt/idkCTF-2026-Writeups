@@ -345,6 +345,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{p14yf41r_mu5tv3_rea1ly_l0v3d_squ4r35_0c5620c8c785ad46a5b7f5}"
+    },
+    {
+      "slug": "vernamvernamvernam",
+      "title": "vernamvernamvernam",
+      "category": "crypto",
+      "points": 200,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 79,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{y0U_mU57_bE_a_m4G1c14n!_64338b18f209d89603607deeab0020ea894}"
     }
   ]
 }
