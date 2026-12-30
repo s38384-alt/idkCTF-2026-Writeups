@@ -555,6 +555,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{CCA818}"
+    },
+    {
+      "slug": "hash-puzzles-1",
+      "title": "Hash Puzzles 1",
+      "category": "crypto",
+      "points": 300,
+      "author": "Zemi",
+      "solves": 155,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idktheCTF-2026:19382417"
     }
   ]
 }

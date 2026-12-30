@@ -48,7 +48,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Hash Puzzles 2 | hash puzzles | 300 |
 | Personal_Bombe | crypto | 200 |
 | JPEG Quantization Seance | forensics | 300 |
-| Hash Puzzles 1 | hash puzzles | 300 |
+| [Hash Puzzles 1](writeups/hash-puzzles-1/writeup.md) | hash puzzles | 300 |
 | [Sanity Check](writeups/sanity-check/writeup.md) | OSINT | 200 |
 | [Stonkfish](writeups/stonkfish/writeup.md) | crypto | 400 |
 | [Stale Cookies](writeups/stale-cookies/writeup.md) | web | 100 |
