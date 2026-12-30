@@ -885,6 +885,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{4_Gr0Up_15_0N1y_A5_5Tr0nG_4S_1t5_14rG35t_PR1m3_5d4b7040fd61}"
+    },
+    {
+      "slug": "friend-of-a-friend",
+      "title": "friend of a friend",
+      "category": "misc",
+      "points": 400,
+      "author": "Velta",
+      "solves": 27,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{r08lox_f14gs_4re_har5_t0_fi8d}"
     }
   ]
 }
