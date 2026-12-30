@@ -210,6 +210,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{r34d_A_M4nu5Cr1p7_0n_D3c1PH3r1n6_Cryp706R4pH1c_Me5S4g3s!_39}"
+    },
+    {
+      "slug": "washington",
+      "title": "Washington",
+      "category": "osint",
+      "points": 100,
+      "author": "",
+      "solves": 329,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{4_3_2_5948_460}"
     }
   ]
 }

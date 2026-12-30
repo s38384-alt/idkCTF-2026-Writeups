@@ -71,7 +71,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Ocean Source Intelligence | OSINT | 300 |
 | Pottuh | OSINT | 100 |
 | fortnite world tour 1 | OSINT | 100 |
-| Washington | OSINT | 100 |
+| [Washington](writeups/washington/writeup.md) | OSINT | 100 |
 | [First_Cryptanalysis](writeups/first-cryptanalysis/writeup.md) | crypto | 100 |
 | [Pentimento](writeups/pentimento/writeup.md) | crypto | 300 |
 | [Laurel_Wreath](writeups/laurel-wreath/writeup.md) | crypto | 100 |
