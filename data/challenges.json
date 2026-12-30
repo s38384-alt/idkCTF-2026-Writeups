@@ -795,6 +795,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "0136f,12d1c,0de58,22fed,34def,383f9,09ba0,3964a"
+    },
+    {
+      "slug": "hash-puzzles-11",
+      "title": "Hash Puzzles 11",
+      "category": "crypto",
+      "points": 900,
+      "author": "Zemi",
+      "solves": 106,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "010be,7b80a,0bc05,19696,bfbb5,ef273,0fb7d,6d26f,63d26,71bd7,10f86,9db66,68441,80976,021aa,1e58b"
     }
   ]
 }
