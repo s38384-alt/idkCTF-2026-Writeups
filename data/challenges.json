@@ -570,6 +570,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idktheCTF-2026:19382417"
+    },
+    {
+      "slug": "jpeg-quantization-seance",
+      "title": "JPEG Quantization Seance",
+      "category": "forensics",
+      "points": 300,
+      "author": "zemi",
+      "solves": 112,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{qu4nt_t4bl3s_wh1sp3r_b3tw33n_sc4ns}"
     }
   ]
 }
