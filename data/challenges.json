@@ -435,6 +435,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{b1rd0f@_f3ather_f1ock_together}"
+    },
+    {
+      "slug": "i-solved-my-own-chall",
+      "title": "I solved my own chall",
+      "category": "osint",
+      "points": 400,
+      "author": "Qu1ck5h0t",
+      "solves": 63,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{c0pP3rsm1th_o3ly_usef00l_iff_yo_a_d4m_Ghub_L4rp3r}"
     }
   ]
 }
