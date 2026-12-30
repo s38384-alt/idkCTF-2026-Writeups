@@ -915,6 +915,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{7h3S3_tHR33_L3ak5_4rE_En0u6h!?_385690a87949f27c407b51827a9e}"
+    },
+    {
+      "slug": "committee-uprising",
+      "title": "Committee_Uprising",
+      "category": "crypto",
+      "points": 300,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 34,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{D4y_0LD_R1ce_4Nd_mon050dIuM_G1uT4mAT3_73f75787210ff17178150}"
     }
   ]
 }

@@ -24,7 +24,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 
 | Challenge | Category | Points |
 |---|---|---|
-| Committee_Uprising | crypto | 300 |
+| [Committee_Uprising](writeups/committee-uprising/writeup.md) | crypto | 300 |
 | [Polyleak](writeups/polyleak/writeup.md) | crypto | 200 |
 | [Smooth_Paint](writeups/smooth-paint/writeup.md) | crypto | 200 |
 | [friend of a friend](writeups/friend-of-a-friend/writeup.md) | misc | 400 |
