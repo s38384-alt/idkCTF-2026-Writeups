@@ -315,6 +315,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{tw3nty_f0ur_byt3s_w4snt_3n0ugh}"
+    },
+    {
+      "slug": "multiple-ciphers",
+      "title": "Multiple_Ciphers",
+      "category": "crypto",
+      "points": 100,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 157,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{mU1t1P13_C1ph3r5_d0nT_b3aT_0nE_6feda6998b1a21a0d787208eafbb}"
     }
   ]
 }
