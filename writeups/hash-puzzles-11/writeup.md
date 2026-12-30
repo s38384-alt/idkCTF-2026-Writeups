@@ -71,10 +71,6 @@ Sixteen inputs. One fingerprint. No shortcuts.
 ## Challenge
 For lane i and nonce n in 0 to 1048575, `H(i,n) = SHA256(b"HP11|lane|" + bytes([i]) + BE32(n))[:12]`, read as a 96-bit big-endian integer. Choose one nonce per lane, distinct, so that the XOR equals `817e51a589d2db3b84a483da`.
 
-| Input | Size | Observable contents |
-|---|---|---|
-| Challenge statement | 1 screenshot | hash definition, lane count, nonce range, target value |
-
 ![](assets/hash_puzzles_11_screenshot.png)
 
 ## What I tried
