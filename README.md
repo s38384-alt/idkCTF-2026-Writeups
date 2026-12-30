@@ -55,7 +55,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | M1cro$oft | rev | 500 |
 | Hill_Climbing | crypto | 200 |
 | ADFGX_V2 | crypto | 200 |
-| SigmaHash | rev | 500 |
+| [SigmaHash](writeups/sigmahash/writeup.md) | rev | 500 |
 | [I solved my own chall](writeups/i-solved-my-own-chall/writeup.md) | OSINT | 400 |
 | [Layered Feathers](writeups/layered-feathers/writeup.md) | crypto | 200 |
 | [Ghost Machine](writeups/ghost-machine/writeup.md) | rev | 500 |
