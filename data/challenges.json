@@ -900,6 +900,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{r08lox_f14gs_4re_har5_t0_fi8d}"
+    },
+    {
+      "slug": "polyleak",
+      "title": "Polyleak",
+      "category": "crypto",
+      "points": 200,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 39,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{7h3S3_tHR33_L3ak5_4rE_En0u6h!?_385690a87949f27c407b51827a9e}"
     }
   ]
 }
