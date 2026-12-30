@@ -26,7 +26,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 |---|---|---|
 | Committee_Uprising | crypto | 300 |
 | Polyleak | crypto | 200 |
-| Smooth_Paint | crypto | 200 |
+| [Smooth_Paint](writeups/smooth-paint/writeup.md) | crypto | 200 |
 | friend of a friend | misc | 400 |
 | [poisoned symbol server](writeups/poisoned-symbol-server/writeup.md) | rev | 300 |
 | [Qǐdòng Yuánshén](writeups/qidong-yuanshen/writeup.md) | misc/forensics | 300 |

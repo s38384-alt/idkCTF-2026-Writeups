@@ -870,6 +870,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{symb0ls_c4n_b3_s0c14l_3ng1n33r1ng}"
+    },
+    {
+      "slug": "smooth-paint",
+      "title": "Smooth_Paint",
+      "category": "crypto",
+      "points": 200,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 42,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{4_Gr0Up_15_0N1y_A5_5Tr0nG_4S_1t5_14rG35t_PR1m3_5d4b7040fd61}"
     }
   ]
 }
