@@ -36,7 +36,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Hash Puzzles 10 | hash puzzles | 800 |
 | Hash Puzzles 8 | hash puzzles | 600 |
 | Hash Puzzles 9 | hash puzzles | 700 |
-| Hash Puzzles 7 | hash puzzles | 500 |
+| [Hash Puzzles 7](writeups/hash-puzzles-7/writeup.md) | hash puzzles | 500 |
 | [Hash Puzzles 6](writeups/hash-puzzles-6/writeup.md) | hash puzzles | 500 |
 | [optimizationfast](writeups/optimizationfast/writeup.md) | rev | 500 |
 | [Hash Puzzles 5](writeups/hash-puzzles-5/writeup.md) | hash puzzles | 500 |

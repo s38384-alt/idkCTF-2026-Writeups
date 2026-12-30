@@ -735,6 +735,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "RLRDRDUUDDRULULRLRDDDUUDDUDLUDRLLRRULRUDLUDULDUURDLDRUDULUDDURUDRLDRDURLULRRUDLLRDULUDDDLURDRLUUUDLURRDLDURULDDULDRRLDRULRUDULDRUUDLUDURDLULDUDRDURLRLLDDURRLLRLURDDRURLLLRDRLLRLUDUUDURDRDURD"
+    },
+    {
+      "slug": "hash-puzzles-7",
+      "title": "Hash Puzzles 7",
+      "category": "crypto",
+      "points": 500,
+      "author": "Zemi",
+      "solves": 64,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "0004ac96,00151407:0003a857,0021ee7c:00011f6e,00043e59:00023837,0010c7f9:000e9570,000eb099:00082baf,0009afb4"
     }
   ]
 }
