@@ -67,7 +67,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Multiple_Ciphers | crypto | 100 |
 | twenty-four bytes | crypto | 300 |
 | CinaaaROokit | misc/forensics | 200 |
-| Planes and tanks | OSINT | 300 |
+| [Planes and tanks](writeups/planes-and-tanks/writeup.md) | OSINT | 300 |
 | [Ocean Source Intelligence](writeups/ocean-source-intelligence/writeup.md) | OSINT | 300 |
 | [Pottuh](writeups/pottuh/writeup.md) | OSINT | 100 |
 | [fortnite world tour 1](writeups/fortnite-world-tour-1/writeup.md) | OSINT | 100 |

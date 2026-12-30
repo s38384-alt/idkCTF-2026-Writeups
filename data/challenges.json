@@ -270,6 +270,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{Deans_Blue_Hole}"
+    },
+    {
+      "slug": "planes-and-tanks",
+      "title": "Planes and tanks",
+      "category": "osint",
+      "points": 300,
+      "author": "The Blank",
+      "solves": 118,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{32.93,-85.98-lake_martin_invitational_marching_contest}"
     }
   ]
 }
