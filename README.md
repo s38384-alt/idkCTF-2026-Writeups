@@ -78,7 +78,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | FIRE_FIRE | crypto | 100 |
 | Spartan_Attack | crypto | 100 |
 | esrever | crypto | 100 |
-| Octs are fun! | crypto | 200 |
+| [Octs are fun!](writeups/octs-are-fun/writeup.md) | crypto | 200 |
 | [😋](writeups/face-savoring-food/writeup.md) | crypto | 100 |
 | [The fastest runner receives the crown](writeups/fastest-runner-receives-the-crown/writeup.md) | misc/forensics | 300 |
 | [Mystical Magic Number](writeups/mystical-magic-number/writeup.md) | crypto | 100 |

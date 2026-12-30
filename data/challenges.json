@@ -99,6 +99,27 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{brown}"
+    },
+    {
+      "slug": "octs-are-fun",
+      "title": "Octs are fun!",
+      "category": "crypto",
+      "points": 200,
+      "author": "Halo_1",
+      "solves": 209,
+      "difficulty": "",
+      "tags": [
+        "octonions",
+        "diffie-hellman",
+        "pohlig-hellman",
+        "smooth-order",
+        "cayley-dickson"
+      ],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{0ct_s0_F4nny_1t_w@s_e4sy_e4sy_r1ght}"
     }
   ]
 }
