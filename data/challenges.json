@@ -165,6 +165,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{26_l3t7er5_4nd_10_numb3r5_m4k3_6_t1me5_6_e9773ab1edd0fc515b}"
+    },
+    {
+      "slug": "laurel-wreath",
+      "title": "Laurel_Wreath",
+      "category": "crypto",
+      "points": 100,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 187,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{1_S4w_Jul1u5_C4e5ar_w1Th_7hE_l4ur31_wr3a7h!_2a1f96ebda3d4c6}"
     }
   ]
 }
