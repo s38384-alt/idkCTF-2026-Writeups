@@ -675,6 +675,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{G3tT1ng_f4stEr_f0R_m3_4nd_S10w3r_For_y0U_7cb495cd50e9082f15}"
+    },
+    {
+      "slug": "optimization3",
+      "title": "optimization3",
+      "category": "rev",
+      "points": 300,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 139,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{7h1S_1s_s0_fa57_Bu7_cAn_w3_G0_f4St3r?_fc9387294f3b76861cf44}"
     }
   ]
 }
