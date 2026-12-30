@@ -645,6 +645,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{tim3_b4s3d_crypto_w4s_n3v3r_r4nd0m}"
+    },
+    {
+      "slug": "hash-puzzles-4",
+      "title": "Hash Puzzles 4",
+      "category": "crypto",
+      "points": 400,
+      "author": "Zemi",
+      "solves": 128,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "7,2,8,0,5,1,6,3,4"
     }
   ]
 }
