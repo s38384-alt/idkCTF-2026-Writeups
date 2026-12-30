@@ -59,7 +59,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | I solved my own chall | OSINT | 400 |
 | Layered Feathers | crypto | 200 |
 | Ghost Machine | rev | 500 |
-| optimization1 | rev | 100 |
+| [optimization1](writeups/optimization1/writeup.md) | rev | 100 |
 | [Come on.. not Island Man again!](writeups/come-on-not-island-man-again/writeup.md) | misc/forensics | 300 |
 | [optimization0](writeups/optimization0/writeup.md) | rev | 100 |
 | [vernamvernamvernam](writeups/vernamvernamvernam/writeup.md) | crypto | 200 |
