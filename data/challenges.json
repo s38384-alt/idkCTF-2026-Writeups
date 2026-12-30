@@ -720,6 +720,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{Th15_1s_T00_f4St_F0r_m3_8ut_h0W_Ab0ut_Y0u_cd1a8ee7fcae02f53}"
+    },
+    {
+      "slug": "hash-puzzles-6",
+      "title": "Hash Puzzles 6",
+      "category": "crypto",
+      "points": 500,
+      "author": "Zemi",
+      "solves": 66,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "RLRDRDUUDDRULULRLRDDDUUDDUDLUDRLLRRULRUDLUDULDUURDLDRUDULUDDURUDRLDRDURLULRRUDLLRDULUDDDLURDRLUUUDLURRDLDURULDDULDRRLDRULRUDULDRUUDLUDURDLULDUDRDURLRLLDDURRLLRLURDDRURLLLRDRLLRLUDUUDURDRDURD"
     }
   ]
 }
