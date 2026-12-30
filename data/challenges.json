@@ -705,6 +705,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "757365723d677565737426726f6c653d726561646572800000000000000000000000000000000000000000014826726f6c653d61646d696e|8df3a8824c6dd88bcf41e20a3c75e8721f9b912231ce81c33f7a96aff4b8943e"
+    },
+    {
+      "slug": "optimizationfast",
+      "title": "optimizationfast",
+      "category": "rev",
+      "points": 500,
+      "author": "pork_roast/Highest-Climber",
+      "solves": 95,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{Th15_1s_T00_f4St_F0r_m3_8ut_h0W_Ab0ut_Y0u_cd1a8ee7fcae02f53}"
     }
   ]
 }
