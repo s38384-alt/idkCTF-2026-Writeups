@@ -405,6 +405,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{D1d_y0U_n0t1C3_pi_1n_th3_p3rMu7A7i0n?_77d1989bea50162ae46b3}"
+    },
+    {
+      "slug": "ghost-machine",
+      "title": "Ghost Machine",
+      "category": "rev",
+      "points": 500,
+      "author": "Zemi",
+      "solves": 117,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{e5c10859fcdd5a058a5bc9280b6461ac}"
     }
   ]
 }
