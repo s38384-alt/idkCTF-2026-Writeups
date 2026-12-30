@@ -765,6 +765,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "93320|000bb497|00020d55,00076fc8;0009ab71,000cfcaf;0001c864,0011f1b1;00026eba,002129f5;001361dd,0016d92d;0013cb54,0019a7af;00063aa7,0009499d;0010d371,001181e8;00049c89,002085c3;00098af2,000e034a;00092698,0009f6ed;001c1d8e,0025d135;0002cbf3,00235a81;0004ffa5,001c7a05;00005b5a,00250cfc;0008d693,000ba402;000018f3,00034cd4"
+    },
+    {
+      "slug": "hash-puzzles-9",
+      "title": "Hash Puzzles 9",
+      "category": "crypto",
+      "points": 700,
+      "author": "Zemi",
+      "solves": 113,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "0005e4e9,000cb177;0008e3e6,0009f62f;00125958,0020947e;0000681e,000b4114;0005bccb,0007d770;0003473a,0026957e;0007d065,0007d2b1;0011f4b3,001b8994;0003c211,0018af8f;0005f7e6,00174a13;00029869,001b4f1d;0000ffa6,0006c88f;0000206a,000ae712;001505db,0025c479;0010771d,001159b4|2d2019aff1"
     }
   ]
 }
