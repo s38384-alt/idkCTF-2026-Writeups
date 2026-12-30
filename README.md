@@ -52,7 +52,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Sanity Check | OSINT | 200 |
 | Stonkfish | crypto | 400 |
 | Stale Cookies | web | 100 |
-| M1cro$oft | rev | 500 |
+| [M1cro$oft](writeups/m1crosoft/writeup.md) | rev | 500 |
 | [Hill_Climbing](writeups/hill-climbing/writeup.md) | crypto | 200 |
 | [ADFGX_V2](writeups/adfgx-v2/writeup.md) | crypto | 200 |
 | [SigmaHash](writeups/sigmahash/writeup.md) | rev | 500 |

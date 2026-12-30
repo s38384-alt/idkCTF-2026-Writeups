@@ -495,6 +495,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{y0u_c4nt_u53_h1l1_c1imb1ng_f0r_h11l_c1ph3r_dd76d36d84555c79}"
+    },
+    {
+      "slug": "m1crosoft",
+      "title": "M1cro$oft",
+      "category": "rev",
+      "points": 500,
+      "author": "Multiflora_Rose",
+      "solves": 91,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{791e4da650212d4b62bcf3e3775643945cfafb0338933f8edae8ba9e83c0034f}"
     }
   ]
 }
