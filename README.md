@@ -53,7 +53,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Stonkfish | crypto | 400 |
 | Stale Cookies | web | 100 |
 | M1cro$oft | rev | 500 |
-| Hill_Climbing | crypto | 200 |
+| [Hill_Climbing](writeups/hill-climbing/writeup.md) | crypto | 200 |
 | [ADFGX_V2](writeups/adfgx-v2/writeup.md) | crypto | 200 |
 | [SigmaHash](writeups/sigmahash/writeup.md) | rev | 500 |
 | [I solved my own chall](writeups/i-solved-my-own-chall/writeup.md) | OSINT | 400 |
