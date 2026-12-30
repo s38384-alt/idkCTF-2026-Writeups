@@ -39,7 +39,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | Hash Puzzles 7 | hash puzzles | 500 |
 | Hash Puzzles 6 | hash puzzles | 500 |
 | optimizationfast | rev | 500 |
-| Hash Puzzles 5 | hash puzzles | 500 |
+| [Hash Puzzles 5](writeups/hash-puzzles-5/writeup.md) | hash puzzles | 500 |
 | [optimization3](writeups/optimization3/writeup.md) | rev | 300 |
 | [optimization2](writeups/optimization2/writeup.md) | rev | 200 |
 | [Hash Puzzles 4](writeups/hash-puzzles-4/writeup.md) | hash puzzles | 400 |
