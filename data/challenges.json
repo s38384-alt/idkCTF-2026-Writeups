@@ -375,6 +375,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{7H47_W45_C0mP13731y_uN0P7!M!z3d_097c3079732b0815c032eae8fb4}"
+    },
+    {
+      "slug": "come-on-not-island-man-again",
+      "title": "Come on.. not Island Man again!",
+      "category": "misc-forensics",
+      "points": 300,
+      "author": "zemi",
+      "solves": 113,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{41n7_n0_w4y_th3_b1g_5te1n_c0mm1t3d}"
     }
   ]
 }
