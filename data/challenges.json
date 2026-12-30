@@ -225,6 +225,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{4_3_2_5948_460}"
+    },
+    {
+      "slug": "fortnite-world-tour-1",
+      "title": "fortnite world tour 1",
+      "category": "osint",
+      "points": 100,
+      "author": "Velta",
+      "solves": 137,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{Paradise_Palms_Florida}"
     }
   ]
 }
