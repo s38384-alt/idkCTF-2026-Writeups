@@ -240,6 +240,21 @@
       "solved_at": null,
       "writeup": true,
       "flag": "idk{Paradise_Palms_Florida}"
+    },
+    {
+      "slug": "pottuh",
+      "title": "Pottuh",
+      "category": "osint",
+      "points": 100,
+      "author": "Anna",
+      "solves": 180,
+      "difficulty": "",
+      "tags": [],
+      "style": "dossier",
+      "solved": true,
+      "solved_at": null,
+      "writeup": true,
+      "flag": "idk{lily_park}"
     }
   ]
 }
