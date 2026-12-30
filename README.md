@@ -50,7 +50,7 @@ came from a teammate, so the screenshot total is the team's, not mine alone.
 | JPEG Quantization Seance | forensics | 300 |
 | Hash Puzzles 1 | hash puzzles | 300 |
 | Sanity Check | OSINT | 200 |
-| Stonkfish | crypto | 400 |
+| [Stonkfish](writeups/stonkfish/writeup.md) | crypto | 400 |
 | [Stale Cookies](writeups/stale-cookies/writeup.md) | web | 100 |
 | [M1cro$oft](writeups/m1crosoft/writeup.md) | rev | 500 |
 | [Hill_Climbing](writeups/hill-climbing/writeup.md) | crypto | 200 |
